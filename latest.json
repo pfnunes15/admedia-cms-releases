@@ -1,5 +1,5 @@
 {
-  "version": "2.33.0",
+  "version": "2.53.0",
   "url": "https://github.com/pfnunes15/admedia-cms-releases/blob/main/CHANGELOG.md",
-  "notes": "A tela do editor de páginas voltou a desenhar os blocos em vez do site inteiro nos sites a que faltava uma rota, e o verificador passa a apanhar esse tipo de falha antes de ela chegar a alguém. O backoffice mostra o ícone do site no separador."
+  "notes": "Uma página passa a ser uma página em todas as línguas, mesmo quando as slugs são traduzidas: a lista deixa de a mostrar repetida, o editor mostra as outras línguas preenchidas em vez de vazias, e gravar deixa de criar páginas novas. «Ver no site» abre a língua que se está a editar."
 }

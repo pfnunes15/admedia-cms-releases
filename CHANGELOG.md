@@ -3,6 +3,27 @@
 O que cada versão trouxe. Os sites lêem o `latest.json` ao lado deste
 ficheiro e avisam no painel quando há uma mais nova do que a instalada.
 
+## 2.53.0
+
+**Uma página é uma página em todas as línguas.** Até aqui o backoffice
+decidia que duas linhas eram a mesma página porque tinham a mesma slug. Num
+site que traduz as slugs — `/our-history` ao lado de `/pt/a-nossa-historia` —
+isso deixou de ser verdade, e a lista mostrava 81 páginas em vez de 23, o
+editor oferecia as outras três línguas vazias, e preencher uma delas criava
+uma página nova em vez de actualizar a tradução.
+
+As páginas ganham um grupo de tradução, como os menus já tinham. A migração
+emparelha o que já existe pela slug, só onde é seguro, e nos sites em que as
+slugs continuam iguais a lista fica exactamente como estava. «Ver no site»
+passa a abrir a língua que se está a editar, com o prefixo dela, e a entrada
+de menu feita a partir de uma página guarda o endereço dessa língua.
+
+O verificador passa a exigir das páginas o que já exigia dos menus: nenhuma
+sem grupo, nenhuma língua repetida num grupo.
+
+*As versões 2.34.0 a 2.52.0 não ficaram registadas aqui; o histórico delas
+está nas etiquetas do repositório do pacote.*
+
 ## 2.33.0
 
 Um ensaio da actualização de um site em produção, feito sobre uma cópia da
